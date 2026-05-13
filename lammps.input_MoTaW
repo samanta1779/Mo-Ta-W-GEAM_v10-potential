@@ -1,0 +1,6 @@
+# ---------- Define Interatomic Potential --------------------- 
+pair_style      geam/alloy10 6.00 8 4 5 3 16 1 6 1 2 16 2 12 # modify this 
+pair_coeff      * * geam.alloy10 # modify this
+mass            1 95.95
+mass            2 180.94788
+mass            3 183.84
